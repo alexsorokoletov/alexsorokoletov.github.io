@@ -50,3 +50,4 @@
 /assets/profile-picture-cfp.png
 /assets/remoteworkbenefits.png
 /assets/replyall.png
+/robots.txt
