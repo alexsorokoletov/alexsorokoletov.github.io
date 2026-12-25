@@ -29,3 +29,9 @@ test('internal links and images resolve', () => {
 test('atom feed has all posts', () => {
   assert.equal((readFileSync(`${dist}/atom.xml`, 'utf8').match(/<entry>/g) || []).length, 17);
 });
+test('font shorthands are valid', () => {
+  // A minifier once merged `font-stretch: 88%` into `font:`. Browsers drop that whole rule.
+  const files = readdirSync(dist, { recursive: true }).filter(f => /\.(css|html)$/.test(f));
+  const bad = files.filter(f => /[{;]font:[^;}]*\d%[^;}]*\d(px|em|rem)/.test(readFileSync(`${dist}/${f}`, 'utf8')));
+  assert.deepEqual(bad, []);
+});
