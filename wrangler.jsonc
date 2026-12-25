@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sorokoletov-site",
+  "compatibility_date": "2026-12-01",
+  // sorokoletov.com is the only public host; *.workers.dev would be a duplicate.
+  "workers_dev": false,
+  "routes": [{ "pattern": "sorokoletov.com", "custom_domain": true }],
+  "assets": {
+    "directory": "dist",
+    // Old post URLs end with a slash. Keep them as they are.
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  // Workers Builds runs `npx wrangler preview` for branches and PRs; it needs this block (it can be empty).
+  "previews": {}
+}

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import { formatDate, getPosts } from '../posts';
+const posts = await getPosts();
+---
+<Base title="Writing">
+  <h1>Writing</h1>
+  <p>Notes since 2015: mobile, Xamarin, C#, git and habits of good teams.</p>
+  <ul class="list">{posts.map((p) => <li><a href={`/${p.path}/`}>{p.title}</a><time datetime={p.date.toISOString()}>{formatDate(p.date)}</time></li>)}</ul>
+</Base>
