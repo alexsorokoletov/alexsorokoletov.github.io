@@ -1,0 +1,22 @@
+---
+import Head from './Head.astro';
+import '../styles/blog.css';
+interface Props { title: string; description?: string }
+const { title, description = 'Notes by Alex Sorokoletov, principal engineer: product UI and AI coding agents.' } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head><Head title={`${title} · Alex Sorokoletov`} description={description} /></head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <a class="name" href="/">Alex Sorokoletov</a>
+      <nav aria-label="Main"><a href="/#bopbop">Work</a> <a href="/archive/">Writing</a> <a href="/about/">About</a> <a href="/atom.xml">Feed</a></nav>
+    </header>
+    <main id="main"><slot /></main>
+    <footer>
+      <p>I build the UI people use, and make coding agents do more with less.</p>
+      <p><a class="btn" href="mailto:alex@sorokoletov.com">Email me</a> <a href="https://github.com/alexsorokoletov">GitHub</a> <a href="https://linkedin.com/in/alexsorokoletov">LinkedIn</a> <a href="https://www.threads.com/@alex.sorokoletov">Threads</a></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,5 @@
+allowBuilds:
+  esbuild: true
+  workerd: true
+# Supply-chain guard: only install versions published at least 7 days ago (minutes).
+minimumReleaseAge: 10080

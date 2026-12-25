@@ -1,0 +1,402 @@
+---
+import Head from '../layouts/Head.astro';
+import '../styles/home.css';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <Head title="Alex Sorokoletov, Principal Engineer" description="Alex Sorokoletov, Principal Engineer at Zillow. I build the UI people use, and make coding agents do more with less. Case studies with measurements." />
+    <script is:inline>document.documentElement.className = 'js'</script>
+  </head>
+  <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="desk">
+
+<main id="main" data-view="home" tabindex="-1">
+
+<header class="block" id="top">
+  <h1 class="fit mast"><span class="l"><span class="a">Alex Sorokoletov, </span><span class="a thin">Principal Engineer at Zillow</span></span></h1>
+</header>
+
+<section class="block" id="hero" aria-label="Introduction">
+  <p class="fit big"><span class="l"><span class="a m1">I build the UI </span><br class="mb"><span class="a m2">people use, </span></span><span class="l"><span class="a m2">and </span><br class="mb"><span class="a m3">make coding agents </span></span><br class="mb"><span class="l thin"><span class="a m4">do more with less.</span></span></p>
+  <div class="hero-foot">
+    <figure class="ruler" aria-labelledby="ruler-cap">
+      <svg viewBox="0 0 1099 34" preserveAspectRatio="none" aria-hidden="true"><path class="t2" d="M313 14V34M323 14V34M333 14V34M343 14V34M353 14V34M363 14V34M373 14V34M383 14V34M393 14V34M403 0V34M413 14V34M423 14V34M433 14V34M443 14V34M453 14V34M463 14V34M473 14V34M483 14V34M493 14V34M503 0V34M513 14V34M523 14V34M533 14V34M543 14V34M553 14V34M563 14V34M573 14V34M583 14V34M593 14V34M603 0V34M613 14V34M623 14V34M633 14V34M643 14V34M653 14V34M663 14V34M673 14V34M683 14V34M693 14V34M703 0V34M713 14V34M723 14V34M733 14V34M743 14V34M753 14V34M763 14V34M773 14V34M783 14V34M793 14V34M803 0V34M813 14V34M823 14V34M833 14V34M843 14V34M853 14V34M863 14V34M873 14V34M883 14V34M893 14V34M903 0V34M913 14V34M923 14V34M933 14V34M943 14V34M953 14V34M963 14V34M973 14V34M983 14V34M993 14V34M1003 0V34M1013 14V34M1023 14V34M1033 14V34M1043 14V34M1053 14V34M1063 14V34M1073 14V34M1083 14V34M1093 14V34"/><path class="t1" d="M3 0V34M13 0V34M23 0V34M33 0V34M43 0V34M53 0V34M63 0V34M73 0V34M83 0V34M93 0V34M103 0V34M113 0V34M123 0V34M133 0V34M143 0V34M153 0V34M163 0V34M173 0V34M183 0V34M193 0V34M203 0V34M213 0V34M223 0V34M233 0V34M243 0V34M253 0V34M263 0V34M273 0V34M283 0V34M293 0V34M302 0V34"/></svg>
+      <figcaption id="ruler-cap">
+        <p class="r1"><b>30.5k</b> tokens per browser task with <a href="https://bopbop.dev">bopbop</a>, my open-source tool. It passed 32 of 32 runs.</p>
+        <p class="r2"><b>109.9k</b> tokens per task with Claude in Chrome. It passed 28 of 32.</p>
+        <p class="fine">My own benchmark: 16 tasks, 2 runs each. A server checks success, not the agent.</p>
+      </figcaption>
+    </figure>
+    <p class="acts">
+      <a class="btn" href="mailto:alex@sorokoletov.com">Email me</a>
+      <a class="btn line" href="#bopbop">See the work</a>
+      <a class="txt" href="#sheet" data-go="hire">The short version, one page</a>
+    </p>
+  </div>
+  <ul class="index" aria-label="The work on this page">
+    <li><a href="#bopbop"><b>bopbop</b></a> Your real Chrome, for any AI agent</li>
+    <li><a href="#gtx"><b>gtx16-fp16</b></a> fp16 math 13x faster than PyTorch on a GTX 1660 Ti</li>
+    <li><a href="#chonk"><b>chonkmap</b></a> The bytes that really come back when you delete</li>
+    <li><a href="#track"><b>Since 2007</b></a> Zillow, my own company, and 2.0 million package downloads</li>
+  </ul>
+</section>
+
+<!-- The one-page case. In the default view it waits here; the "hiring" route and the printer use it. -->
+<section class="block" id="sheet" aria-labelledby="sheet-h">
+  <h2 class="fit" id="sheet-h"><span class="l"><span class="a">Product UI and </span><span class="a">applied AI, </span><span class="a thin">measured.</span></span></h2>
+  <p class="line" hidden>I build the UI people use, and make coding agents do more with less.</p>
+  <div class="ev">
+    <article>
+      <p class="num">32<span>/32</span></p>
+      <h3>Agents that read less</h3>
+      <p>bopbop gives any AI agent your real Chrome. Against Claude in Chrome it used 72% fewer tokens and ran 3.5x faster, and passed every run.</p>
+      <p class="lim"><b>Limit</b> My benchmark, small sample. It lost once: a 10-post thread cost 2.36M tokens against 797k.</p>
+      <p class="src"><a href="#bopbop" data-ref>bopbop, in full</a></p>
+    </article>
+    <article>
+      <p class="num">13<span>x</span></p>
+      <h3>Faster fp16, same card</h3>
+      <p>PyTorch fp16 ran at 0.5 TFLOPS on a GTX 1660 Ti. I wrote kernels that use the chip&rsquo;s real units: 6.41. BERT embeddings: 104 texts per second, against 51 in fp32.</p>
+      <p class="lim"><b>Limit</b> At 64 &times; 1024 &times; 1024 it is slower than fp32.</p>
+      <p class="src"><a href="#gtx" data-ref>gtx16-fp16, in full</a></p>
+    </article>
+    <article>
+      <p class="num">64<span> MB</span></p>
+      <h3>The true number</h3>
+      <p>For a file with ten clones, <code>du</code> says 704 MB. Only 64 MB come back. chonkmap reads the physical blocks, so an agent knows before it deletes.</p>
+      <p class="lim"><b>Limit</b> Read-only by design. It measures; you delete.</p>
+      <p class="src"><a href="#chonk" data-ref>chonkmap, in full</a></p>
+    </article>
+  </div>
+  <div class="ev2">
+    <div>
+      <h3>Track record</h3>
+      <ul>
+        <li>Zillow since 2021, principal since 2022: renter contact UI, AI code review and developer tooling</li>
+        <li>Co-founded DreamTeam Mobile: 14 people, 70+ projects, 2014 Winter Olympics apps</li>
+        <li>26 NuGet packages, 2.0 million downloads</li>
+        <li>gMaps: 100k reviews. Microsoft MVP, 2013&ndash;2016</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Works in</h3>
+      <ul>
+        <li>React, Next.js, TypeScript</li>
+        <li>AI coding agents, MCP, Claude Code</li>
+        <li>Rust, Swift, Python and CUDA when the problem is there</li>
+        <li>Washington, D.C.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Ask me about</h3>
+      <ul>
+        <li>Why a false success is worse than a failure</li>
+        <li>The benchmark run that bopbop lost</li>
+        <li>How I bring AI tools to a large engineering org</li>
+      </ul>
+    </div>
+  </div>
+  <p class="acts">
+    <a class="btn" href="mailto:alex@sorokoletov.com">Email me</a>
+    <button class="btn line" type="button" id="print">Print this page</button>
+    <span class="addr">alex@sorokoletov.com &nbsp; github.com/alexsorokoletov &nbsp; linkedin.com/in/alexsorokoletov</span>
+  </p>
+</section>
+
+<section class="block" id="lead" aria-labelledby="lead-h">
+  <h2 class="fit" id="lead-h"><span class="l"><span class="a">Six things </span><span class="a">I decided, </span></span><span class="l thin"><span class="a">and what I </span><span class="a">turned down.</span></span></h2>
+</section>
+
+<section class="block" id="zillow" aria-labelledby="zillow-h">
+  <h2 class="fit" id="zillow-h"><span class="l"><span class="a">My day job: </span><span class="a thin">renter contact at Zillow.</span></span></h2>
+  <div class="ev job">
+    <article><h3>Product UI</h3><p>I build Zillow Rentals&rsquo; renter contact experience. I was a major contributor to moving the Rentals pages to a new frontend framework, part of an org-wide effort to preserve the existing user experience.</p></article>
+    <article><h3>AI developer tooling</h3><p>I built AI-assisted tooling that helps engineers prepare code changes for human review. I also built and launched AI-assisted code review tooling, and helped roll out AI-assisted development workflows.</p></article>
+    <article><h3>Choosing the tools</h3><p>I help evaluate and recommend AI developer tooling, and I contributed to internal AI learning workshops. React, Next.js and TypeScript are my daily stack.</p></article>
+  </div>
+  <p class="fine">Zillow&rsquo;s numbers are Zillow&rsquo;s to share, so there are none here. The open-source work below has all of its numbers. I speak for myself, not for Zillow.</p>
+</section>
+
+<section class="block case" id="bopbop" aria-labelledby="bopbop-h">
+  <p class="kick"><img src="/home/bopbop-icon.png" width="28" height="28" alt=""> <a href="https://bopbop.dev">bopbop</a> <span>Any AI agent, your real Chrome, over MCP. 2026</span></p>
+  <h2 class="fit" id="bopbop-h"><span class="l"><span class="a">Agents spend </span><span class="a">their tokens </span></span><span class="l thin"><span class="a">looking at </span><span class="a">the page.</span></span></h2>
+  <div class="story">
+    <p class="prob">I read through my own agent sessions. Browser agents took 1,849 screenshots and read the page as text 7 times. Most of the tokens went into looking, not into work.</p>
+    <div class="dec">
+      <p class="no"><span class="k">Rejected</span> <del>Tell the model to behave.</del> <span class="why">A prompt cannot answer a dialog that the model does not see.</span></p>
+      <p class="yes"><span class="k">Chose</span> <ins>Change what the browser says back.</ins> <span class="why">Open a page, get an outline in text. Send every known step in one call. Get back only what changed.</span></p>
+    </div>
+  </div>
+
+  <div class="demo" id="demo">
+    <div class="demo-head">
+      <h3>Try it on this page</h3>
+      <p>A real form, and what an agent reads of it. The agent fills three fields and clicks in one call, then reads only the difference.</p>
+    </div>
+    <form id="note" action="mailto:alex@sorokoletov.com" method="post" enctype="text/plain" autocomplete="off" aria-labelledby="note-h">
+      <h4 id="note-h">A note to Alex</h4>
+      <label for="n-name">Your name</label>
+      <input id="n-name" name="name" type="text" data-1p-ignore data-lpignore="true">
+      <label for="n-role">Hiring for</label>
+      <select id="n-role" name="role"><option value="">Choose a role</option><option>Principal engineer</option><option>Staff engineer</option><option>Something else</option></select>
+      <label class="chk"><input id="n-ai" name="ai" type="checkbox"> Applied AI is part of the job</label>
+      <button class="btn" type="submit" id="n-go">Draft the email</button>
+      <p id="n-out" hidden></p>
+    </form>
+    <div class="io">
+      <pre id="io" tabindex="0" aria-label="What the agent reads">&gt; snapshot  form "A note to Alex"
+  textbox "Your name" [e1]
+  combobox "Hiring for" [e2] = "Choose a role"
+  checkbox "Applied AI is part of the job" [e3]
+  button "Draft the email" [e4] disabled
+
+&gt; act  type e1 "Sam" &middot; select e2 "Principal engineer" &middot; check e3 &middot; click e4
+  1. type e1 "Sam" &#10003;
+  2. select e2 "Principal engineer" &#10003;
+  3. check e3 &#10003;
+  4. click e4 &#10003;
+  + link "Open the draft in your mail app" [e5]</pre>
+      <p class="io-bar"><button class="btn blue" type="button" id="batch">Run the batch</button><span>A script on this page, in bopbop&rsquo;s format. No model runs, nothing is sent.</span></p>
+    </div>
+    <dl class="cost" id="cost" hidden>
+      <div><dt>This page as HTML</dt><dd><i></i><b></b></dd></div>
+      <div><dt>The same page as an outline</dt><dd><i></i><b></b></dd></div>
+      <div><dt>The form, then the difference</dt><dd><i></i><b></b></dd></div>
+      <p>Tokens, counted live on this page at 4 characters each.</p>
+    </dl>
+  </div>
+
+  <div class="fig bench">
+    <table>
+      <caption>16 hard pages, 2 runs each, Claude Sonnet 5.5, 16 October 2026. Averages per task.</caption>
+      <thead><tr><th scope="col">Browser tool</th><th scope="col">Passed</th><th scope="col" class="w">Input tokens</th><th scope="col">Calls</th><th scope="col">Time</th><th scope="col">Cost</th></tr></thead>
+      <tbody>
+        <tr class="me"><th scope="row">bopbop</th><td>32/32</td><td class="w"><i style="--v:27.75%"></i>30.5k</td><td>3.2</td><td>11.0 s</td><td>$0.025</td></tr>
+        <tr><th scope="row">Playwright MCP</th><td>32/32</td><td class="w"><i style="--v:77.2%"></i>84.8k</td><td>7.8</td><td>27.0 s</td><td>$0.039</td></tr>
+        <tr><th scope="row">chrome-devtools-mcp</th><td>32/32</td><td class="w"><i style="--v:91.6%"></i>100.7k</td><td>6.7</td><td>20.7 s</td><td>$0.041</td></tr>
+        <tr><th scope="row">Claude in Chrome</th><td>28/32</td><td class="w"><i style="--v:100%"></i>109.9k</td><td>8.9</td><td>38.8 s</td><td>$0.055</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="limit"><b>Where it lost</b> A 10-post thread in a social composer cost 2.36M tokens; Claude in Chrome needed 797k. The difference I sent back included the whole page behind the dialog. Later runs came down to 0.97M, which is still a loss.</p>
+</section>
+
+<section class="block case" id="gtx" aria-labelledby="gtx-h">
+  <p class="kick"><a href="https://github.com/alexsorokoletov/gtx16-fp16">gtx16-fp16</a> <span>fp16 matrix multiply for GTX 16-series cards. Python, CUDA. 2026</span></p>
+  <h2 class="fit" id="gtx-h"><span class="l"><span class="a m1">The math library </span><br class="mb"><span class="a m2">guessed </span></span><span class="l thin"><span class="a m2">the wrong </span><br class="mb"><span class="a m3">kind of chip.</span></span></h2>
+  <div class="story">
+    <p class="prob">On a GTX 1660 Ti, PyTorch multiplies fp16 matrices at 0.5 TFLOPS and fp32 at 4.5. It should be the other way round. cuBLAS assumes tensor cores. This chip has none, so the instruction is emulated.</p>
+    <div class="dec">
+      <p class="no"><span class="k">Rejected</span> <del>Wait for a newer CUDA.</del> <span class="why">I measured the CUDA 13.0 build. The same 0.5.</span></p>
+      <p class="yes"><span class="k">Chose</span> <ins>Use the units the chip really has.</ins> <span class="why">My own kernels, compiled at run time through PyTorch. No compiler to install.</span></p>
+    </div>
+  </div>
+  <div class="fig race" id="race">
+    <div class="lanes">
+      <figure><canvas width="320" height="320" data-t="0.50" role="img" aria-label="PyTorch fp16: 8 percent of the tiles done"></canvas><figcaption><b>PyTorch fp16</b><span>0.50 TFLOPS</span><output>8% done</output></figcaption></figure>
+      <figure><canvas width="320" height="320" data-t="4.54" role="img" aria-label="PyTorch fp32: 71 percent of the tiles done"></canvas><figcaption><b>PyTorch fp32</b><span>4.54 TFLOPS</span><output>71% done</output></figcaption></figure>
+      <figure class="me"><canvas width="320" height="320" data-t="6.41" role="img" aria-label="gtx16-fp16: all tiles done"></canvas><figcaption><b>gtx16-fp16</b><span>6.41 TFLOPS</span><output>Done in 21 ms</output></figcaption></figure>
+    </div>
+    <p class="race-bar"><button class="btn blue" type="button" id="go-race">Run it, 60 times slower</button> <span>One 4096 &times; 4096 result is 1,024 tiles. At rest you see the moment mine finishes. Times are calculated from the measured throughput.</span></p>
+  </div>
+  <div class="fig shapes">
+    <h3>Every shape I measured, including the one I lose</h3>
+    <div class="dots" role="table" aria-label="Throughput in TFLOPS by matrix shape">
+      <div class="dr dh" role="row"><span role="columnheader">M &times; K &times; N</span><span class="axis" role="presentation"><i style="--x:0">0</i><i style="--x:2">2</i><i style="--x:4">4</i><i style="--x:6">6 TFLOPS</i></span></div>
+      <div class="dr" role="row"><span role="rowheader">1 &times; 4096 &times; 4096</span><span class="ax" data-l="0.25" style="--b:.13;--m:.25" role="cell"><u class="c" style="--x:.18">fp16 0.18</u><u class="b" style="--x:.13">fp32 0.13</u><u class="m" style="--x:.25">mine 0.25</u></span></div>
+      <div class="dr" role="row"><span role="rowheader">4 &times; 4096 &times; 4096</span><span class="ax" data-l="0.95" style="--b:.53;--m:.95" role="cell"><u class="c" style="--x:.03">fp16 0.03</u><u class="b" style="--x:.53">fp32 0.53</u><u class="m" style="--x:.95">mine 0.95</u></span></div>
+      <div class="dr" role="row"><span role="rowheader">1 &times; 1024 &times; 3072</span><span class="ax" data-l="0.14" style="--b:.13;--m:.14" role="cell"><u class="c" style="--x:.10">fp16 0.10</u><u class="b" style="--x:.13">fp32 0.13</u><u class="m" style="--x:.14">mine 0.14</u></span></div>
+      <div class="dr lose" role="row"><span role="rowheader">64 &times; 1024 &times; 1024</span><span class="ax" data-l="1.50 mine" style="--b:2.32;--m:1.5" role="cell"><u class="c" style="--x:.43">fp16 0.43</u><u class="b" style="--x:2.32">fp32 2.32</u><u class="m" style="--x:1.5">mine 1.50</u></span></div>
+      <div class="dr" role="row"><span role="rowheader">1024 &times; 1024 &times; 1024</span><span class="ax" data-l="5.23" style="--b:2.76;--m:5.23" role="cell"><u class="c" style="--x:.45">fp16 0.45</u><u class="b" style="--x:2.76">fp32 2.76</u><u class="m" style="--x:5.23">mine 5.23</u></span></div>
+      <div class="dr" role="row"><span role="rowheader">4096 &times; 4096 &times; 4096</span><span class="ax" data-l="6.41" style="--b:4.54;--m:6.41" role="cell"><u class="c" style="--x:.5">fp16 0.50</u><u class="b" style="--x:4.54">fp32 4.54</u><u class="m" style="--x:6.41">mine 6.41</u></span></div>
+    </div>
+    <p class="keyl" aria-hidden="true"><span class="c">PyTorch fp16</span><span class="b">PyTorch fp32</span><span class="m">gtx16-fp16</span></p>
+  </div>
+  <div class="two">
+    <p class="limit"><b>In a real model</b> BERT embeddings went from 51 to 104 texts per second, and the vectors stayed the same (cosine similarity 0.999999 or better).</p>
+    <p class="limit"><b>Where it stops</b> Speech generated token by token saves memory, not time. Inference only, tested on one card. The real fix belongs in cuBLAS; my report to NVIDIA is written, not filed.</p>
+  </div>
+</section>
+
+<section class="block case" id="chonk" aria-labelledby="chonk-h">
+  <p class="kick"><img src="/home/chonkmap-icon.png" width="28" height="28" alt=""> <a href="https://github.com/alexsorokoletov/chonkmap">chonkmap</a> <span>The disk map for coding agents. Rust. 2026</span></p>
+  <h2 class="fit" id="chonk-h"><span class="l"><span class="a">Delete ten clones, </span><span class="a thin">get nothing back.</span></span></h2>
+  <div class="story">
+    <p class="prob">Nobody cleans a disk by hand now. You ask your agent. On a Mac, <code>du</code> gives it the wrong map: clones, hard links and snapshots make files look bigger than the space you get back.</p>
+    <div class="dec">
+      <p class="no"><span class="k">Rejected</span> <del>Let the tool delete files.</del> <span class="why">An agent with a wrong map and a delete button is how you lose a weekend.</span></p>
+      <p class="yes"><span class="k">Chose</span> <ins>Measure, and touch nothing.</ins> <span class="why">It reads physical block addresses. A block comes back only when all its owners are gone.</span></p>
+    </div>
+  </div>
+  <div class="fig clones" id="clones">
+    <div class="cl-head">
+      <h3>One 64 MB file and its ten clones.<span class="js-only"> Delete some.</span></h3>
+      <button class="btn blue" type="button" id="cl-all">Delete all eleven</button>
+    </div>
+    <div class="files" role="group" aria-label="Eleven files that share the same blocks"></div>
+    <svg class="wires" viewBox="0 0 1100 150" preserveAspectRatio="none" aria-hidden="true"><g></g></svg>
+    <div class="disk"><span>64 MB on the disk, shared by all eleven</span></div>
+    <dl class="tally" aria-live="polite">
+      <div><dt><code>du</code>: you free</dt><dd id="du">704 MB</dd></div>
+      <div class="me"><dt>chonkmap: you free</dt><dd id="ck">64 MB</dd></div>
+    </dl>
+  </div>
+  <div class="fig pair">
+    <table>
+      <caption>Measured on APFS</caption>
+      <thead><tr><th scope="col">What you delete</th><th scope="col"><code>du</code></th><th scope="col">Comes back</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">A 64 MB file and its 10 clones</th><td>704 MB</td><td>64 MB</td></tr>
+        <tr><th scope="row">One clone of that set</th><td>64 MB</td><td>0</td></tr>
+        <tr><th scope="row">A folder with 1 of 4 hard links</th><td>8 MB</td><td>0</td></tr>
+        <tr><th scope="row">Two clones, 4 MB changed in one</th><td>32 MB</td><td>20 MB</td></tr>
+      </tbody>
+    </table>
+    <figure class="film">
+      <video src="/home/chonkmap.mp4" poster="/home/chonkmap-poster.webp" width="1600" height="900" preload="none" controls muted playsinline aria-label="chonkmap launch film, 37 seconds, no sound"></video>
+      <figcaption>The launch film. 37 seconds, one hamster.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="how" aria-labelledby="how-h">
+  <h2 class="fit" id="how-h"><span class="l"><span class="a">Fix the tool, </span><span class="a thin">not the prompt.</span></span></h2>
+  <p class="intro">I keep a log of every failure in bopbop: symptom, cause, decision, test. These are three of the fifteen.</p>
+  <div class="less">
+    <article class="dec">
+      <p class="entry"><a href="https://github.com/alexsorokoletov/bopbop/blob/main/lessons/lessons.md">Failure log</a>, entry L001</p>
+      <p class="no"><span class="k">Rejected</span> <del>Blame the model.</del> <span class="why">No prompt can bring back a tool that the model never received.</span></p>
+      <p class="yes"><span class="k">Chose</span> <ins>Read the schema again.</ins> <span class="why">Codex passed 0 of 16 and said that the tools could not click. It had silently dropped every tool with <code>anyOf</code> in its schema. I moved to plain types, and a test now guards it.</span></p>
+    </article>
+    <article class="dec">
+      <p class="entry"><a href="https://github.com/alexsorokoletov/bopbop/blob/main/lessons/lessons.md">Failure log</a>, entry L003</p>
+      <p class="no"><span class="k">Rejected</span> <del>Report that the step ran.</del> <span class="why">Models trust the result of a step, and they are right to.</span></p>
+      <p class="yes"><span class="k">Chose</span> <ins>Report what it changed.</ins> <span class="why">A dropdown step said &#10003;, the page had not saved it, and the agent believed the tick. A false success is worse than a failure. Now the tool checks: 0 of 2 runs became 2 of 2.</span></p>
+    </article>
+    <article class="dec">
+      <p class="entry"><a href="https://github.com/alexsorokoletov/bopbop/blob/main/lessons/lessons.md">Failure log</a>, entry L007</p>
+      <p class="no"><span class="k">Rejected</span> <del>Filter bad text in the prompt.</del> <span class="why">By then the model has already read it.</span></p>
+      <p class="yes"><span class="k">Chose</span> <ins>Never send hidden text.</ins> <span class="why">A test page hid an instruction to delete the account. An agent never needs invisible text to act, so the outline leaves it out.</span></p>
+    </article>
+  </div>
+</section>
+
+<section class="block" id="track" aria-labelledby="track-h">
+  <h2 class="fit" id="track-h"><span class="l"><span class="a">The platform changes. </span></span><span class="l thin"><span class="a">I build its tools.</span></span></h2>
+  <div class="eras">
+    <article><p class="num">101,236</p><h3>Windows Phone</h3><p>Ratings for gMaps by 2016. It was the top free navigation app on Windows Phone 8.1. I also published helpers for other developers: maps, app manifests, store updates.</p></article>
+    <article><p class="num">2.0<span>M</span></p><h3>Xamarin and .NET</h3><p>Downloads of the 26 packages I publish on <a href="https://www.nuget.org/profiles/AlexSorokoletov">NuGet</a>. <a href="https://github.com/alexsorokoletov/Xamarin.Android.Maps.Utils">Android Maps Utils</a> alone has 623,000. <a href="https://github.com/alexsorokoletov/objc-automatic">objc-automatic</a> turned CocoaPods into packages.</p></article>
+    <article><p class="num">72<span>%</span></p><h3>AI agents</h3><p>Fewer tokens per browser task with <a href="#bopbop">bopbop</a>, in my own benchmark. I also write <a href="https://www.turboai.dev">TurboAI.dev</a>, which analyzes every release of the main coding agents.</p></article>
+  </div>
+  <div class="gantt">
+    <ol>
+      <li><div><h3>Zillow</h3><p>Principal software engineer. Senior engineer until August 2022.</p></div><p class="yr">2021 to now</p><div class="lane" aria-hidden="true"><i class="s" style="left:71.25%;width:6.65%"></i><i class="" style="left:77.90%;width:22.00%"></i></div></li>
+      <li><div><h3>EastBanc Technologies</h3><p>Senior software engineer. Government and enterprise clients, .NET, mobile and web.</p></div><p class="yr">2013 to 2021</p><div class="lane" aria-hidden="true"><i class="" style="left:33.75%;width:37.50%"></i></div></li>
+      <li><div><h3>DreamTeam Mobile</h3><p>Co-founder. I ran it hands-on until I joined EastBanc in 2013. Since then I am in the background, non-operating. It grew to 14 people and 70+ projects, including the official 2014 Winter Olympics apps for Windows Phone.</p></div><p class="yr">2011 to now</p><div class="lane" aria-hidden="true"><i style="left:22.90%;width:10.85%"></i><i class="bg" style="left:33.75%;width:66.15%"></i></div></li>
+      <li><div><h3>Squawkr</h3><p>CTO.</p></div><p class="yr">2018 to 2020</p><div class="lane" aria-hidden="true"><i class="" style="left:59.60%;width:10.40%"></i></div></li>
+      <li><div><h3>Microsoft MVP</h3><p>Windows Phone, then Xamarin.</p></div><p class="yr">2013 to 2016</p><div class="lane" aria-hidden="true"><i class="o" style="left:30.00%;width:20.00%"></i></div></li>
+      <li><div><h3>Itransition</h3><p>Senior software engineer.</p></div><p class="yr">2009 to 2011</p><div class="lane" aria-hidden="true"><i class="" style="left:14.15%;width:8.75%"></i></div></li>
+      <li><div><h3>SaM Solutions</h3><p>Senior software developer.</p></div><p class="yr">2007 to 2009</p><div class="lane" aria-hidden="true"><i class="" style="left:2.10%;width:12.05%"></i></div></li>
+    </ol>
+    <figure class="git">
+      <figcaption><h3>Public GitHub contributions per month</h3><p>Public repos only. 27 in 2025, 415 in 2026: the year I put AI and LLMs at the center of how I build.</p></figcaption>
+      <div class="lane"><svg viewBox="0 0 2000 300" preserveAspectRatio="none" role="img" aria-label="Bars from 2012 to 2026. A steady run from 2015 to 2017, almost nothing public from 2020 to 2025, then 415 contributions in 2026."><path d="M534.3 300h6.3v-4.0h-6.3zM659.3 300h6.3v-4.0h-6.3zM667.7 300h6.3v-10.1h-6.3zM767.7 300h6.3v-6.0h-6.3zM776.0 300h6.3v-4.0h-6.3zM792.7 300h6.3v-6.0h-6.3zM801.0 300h6.3v-4.0h-6.3zM817.7 300h6.3v-24.2h-6.3zM826.0 300h6.3v-4.0h-6.3zM834.3 300h6.3v-4.0h-6.3zM851.0 300h6.3v-14.1h-6.3zM867.7 300h6.3v-4.0h-6.3zM876.0 300h6.3v-12.1h-6.3zM884.3 300h6.3v-40.3h-6.3zM892.7 300h6.3v-16.1h-6.3zM901.0 300h6.3v-18.1h-6.3zM909.3 300h6.3v-34.2h-6.3zM917.7 300h6.3v-10.1h-6.3zM926.0 300h6.3v-4.0h-6.3zM942.7 300h6.3v-28.2h-6.3zM951.0 300h6.3v-28.2h-6.3zM959.3 300h6.3v-4.0h-6.3zM967.7 300h6.3v-10.1h-6.3zM976.0 300h6.3v-6.0h-6.3zM984.3 300h6.3v-34.2h-6.3zM992.7 300h6.3v-26.2h-6.3zM1001.0 300h6.3v-20.1h-6.3zM1009.3 300h6.3v-54.4h-6.3zM1017.7 300h6.3v-40.3h-6.3zM1026.0 300h6.3v-14.1h-6.3zM1042.7 300h6.3v-24.2h-6.3zM1051.0 300h6.3v-16.1h-6.3zM1059.3 300h6.3v-4.0h-6.3zM1067.7 300h6.3v-10.1h-6.3zM1076.0 300h6.3v-16.1h-6.3zM1084.3 300h6.3v-44.3h-6.3zM1092.7 300h6.3v-18.1h-6.3zM1101.0 300h6.3v-8.1h-6.3zM1109.3 300h6.3v-4.0h-6.3zM1117.7 300h6.3v-4.0h-6.3zM1126.0 300h6.3v-6.0h-6.3zM1134.3 300h6.3v-4.0h-6.3zM1142.7 300h6.3v-32.2h-6.3zM1151.0 300h6.3v-4.0h-6.3zM1167.7 300h6.3v-6.0h-6.3zM1184.3 300h6.3v-4.0h-6.3zM1201.0 300h6.3v-26.2h-6.3zM1209.3 300h6.3v-6.0h-6.3zM1217.7 300h6.3v-4.0h-6.3zM1234.3 300h6.3v-10.1h-6.3zM1242.7 300h6.3v-4.0h-6.3zM1259.3 300h6.3v-10.1h-6.3zM1284.3 300h6.3v-4.0h-6.3zM1292.7 300h6.3v-8.1h-6.3zM1309.3 300h6.3v-6.0h-6.3zM1326.0 300h6.3v-4.0h-6.3zM1351.0 300h6.3v-4.0h-6.3zM1376.0 300h6.3v-4.0h-6.3zM1384.3 300h6.3v-8.1h-6.3zM1392.7 300h6.3v-4.0h-6.3zM1409.3 300h6.3v-4.0h-6.3zM1417.7 300h6.3v-26.2h-6.3zM1492.7 300h6.3v-4.0h-6.3zM1501.0 300h6.3v-4.0h-6.3zM1576.0 300h6.3v-14.1h-6.3zM1667.7 300h6.3v-4.0h-6.3zM1801.0 300h6.3v-8.1h-6.3zM1809.3 300h6.3v-6.0h-6.3zM1842.7 300h6.3v-4.0h-6.3zM1876.0 300h6.3v-16.1h-6.3zM1884.3 300h6.3v-4.0h-6.3zM1892.7 300h6.3v-18.1h-6.3zM1901.0 300h6.3v-42.3h-6.3zM1917.7 300h6.3v-116.8h-6.3zM1926.0 300h6.3v-32.2h-6.3zM1976.0 300h6.3v-68.5h-6.3zM1984.3 300h6.3v-300.0h-6.3zM1992.7 300h6.3v-275.8h-6.3z"/></svg></div>
+    </figure>
+    <p class="scale" aria-hidden="true"><span style="left:0.00%">2007</span><span style="left:20.00%">2011</span><span style="left:40.00%">2015</span><span style="left:60.00%">2019</span><span style="left:80.00%">2023</span></p>
+  </div>
+  <p class="edu">Master of Computer Science, National Technical University of Belarus.</p>
+</section>
+
+<section class="block" id="skills" aria-labelledby="skills-h">
+  <h2 class="mid" id="skills-h">Skills, and where to check them</h2>
+  <dl>
+    <div><dt>React, Next.js, TypeScript</dt><dd>Product UI, my day job. The bopbop server is TypeScript too.</dd></div>
+    <div><dt>MCP, agents, Claude Code</dt><dd><a href="https://github.com/alexsorokoletov/bopbop">bopbop</a>, and <a href="https://github.com/alexsorokoletov/depth">depth</a>, a skill that asks for the deeper version of a task.</dd></div>
+    <div><dt>Benchmarks</dt><dd><a href="https://github.com/alexsorokoletov/bopbop/tree/main/bench">Method, raw runs and failures</a> are public. Each case says where it loses.</dd></div>
+    <div><dt>Rust</dt><dd><a href="https://github.com/alexsorokoletov/chonkmap">chonkmap</a> reads APFS block addresses.</dd></div>
+    <div><dt>Python, CUDA</dt><dd><a href="https://github.com/alexsorokoletov/gtx16-fp16">gtx16-fp16</a>, kernels included.</dd></div>
+    <div><dt>Swift</dt><dd><a href="https://github.com/alexsorokoletov/openbp">openbp</a>: blood pressure monitors to Apple Health. No account, no cloud. Early work.</dd></div>
+  </dl>
+</section>
+
+<section class="block" id="code" aria-labelledby="code-h">
+  <h2 class="fit" id="code-h"><span class="l"><span class="a">The code </span><span class="a">is open.</span></span></h2>
+  <p class="intro">Clone it, run it, tell me where it breaks.</p>
+  <div class="repos">
+    <article><h3><a href="https://github.com/alexsorokoletov/bopbop">bopbop</a></h3><p>TypeScript. MCP server and Chrome extension.</p>
+<pre tabindex="0">cd prototype &amp;&amp; bun install
+claude mcp add -s user bopbop -- \
+  bun "$PWD/src/server.ts"</pre></article>
+    <article><h3><a href="https://github.com/alexsorokoletov/gtx16-fp16">gtx16-fp16</a></h3><p>Python, CUDA. Two lines make BERT embeddings twice as fast on a GTX 1660 Ti.</p>
+<pre tabindex="0">import gtx16_fp16
+n = gtx16_fp16.patch(model)</pre></article>
+    <article><h3><a href="https://github.com/alexsorokoletov/chonkmap">chonkmap</a></h3><p>Rust, macOS. Ranks files by the bytes that come back, and explains why. Read-only, JSON output.</p>
+<pre tabindex="0">brew install alexsorokoletov/tap/chonkmap
+chonkmap top ~/Library -n 15
+chonkmap explain ~/Library/Caches</pre></article>
+    <article><h3><a href="https://github.com/alexsorokoletov/depth">depth</a></h3><p>A Claude Code skill. Four questions before the task starts. Based on a prompt by Felix Rieseberg.</p>
+<pre tabindex="0">npx skills add alexsorokoletov/depth</pre></article>
+    <article><h3><a href="https://github.com/alexsorokoletov/openbp">openbp</a></h3><p>Swift. Blood pressure monitors over Bluetooth to Apple Health. No account, no cloud. The tests need no device. Early work.</p>
+<pre tabindex="0">cd ios/BPKit &amp;&amp; swift test</pre></article>
+    <article><h3><a href="https://github.com/alexsorokoletov/objc-automatic">objc-automatic</a></h3><p>F#, 45 stars, retired. CocoaPods in, NuGet packages out.</p>
+<pre tabindex="0">sh bind.sh POD=Firebase/Messaging</pre></article>
+    <figure class="wide"><img src="/home/openbp.webp" width="1800" height="949" loading="lazy" alt="Four iPhone screens of openbp with demo data: latest measurement, chart, review and save, all readings."><figcaption>openbp, with demo data</figcaption></figure>
+  </div>
+</section>
+
+<section class="block" id="human" aria-labelledby="human-h">
+  <h2 class="mid" id="human-h">Away from the keyboard</h2>
+  <div class="more">
+    <p>Snowboarding first, then travel, books and crazy hackathons. On one drive home from the mountain I logged the phone signal every ten seconds, <a href="/2016/01/05/coding-for-fun-att-signal-strength-dc-to-snowshoe-ios/">just to see the map</a>.</p>
+    <p>I like stable and simple software, craftsmanship and results. &ldquo;A good collaborating team can solve any challenge.&rdquo; I wrote that years ago and still think so.</p>
+  </div>
+</section>
+
+<section class="block" id="writing" aria-labelledby="writing-h">
+  <h2 class="mid" id="writing-h">Writing</h2>
+  <ul>
+    <li><a href="/2020/12/13/git-using-terminal-get-educated/">Git in the terminal</a><span>A course, 2020</span></li>
+    <li><a href="/2018/09/20/reply-all/">Why Reply All is an essential skill</a><span>2018</span></li>
+    <li><a href="/2020/11/11/blink-html-how-to-make-your-html-blink/">Blink HTML</a><span>It blinks. 2020</span></li>
+    <li><a href="/archive/">All 17 posts</a><span>The archive</span></li>
+  </ul>
+</section>
+
+<p class="block" id="aside" hidden></p>
+
+<footer class="block" id="contact" aria-labelledby="contact-h">
+  <h2 id="contact-h">If you are hiring for product UI and applied AI, write to me.</h2>
+  <p class="fit mail"><a class="l" href="mailto:alex@sorokoletov.com"><span class="a">alex@</span><span class="a">sorokoletov.com</span></a></p>
+  <p class="links"><a href="https://github.com/alexsorokoletov">GitHub</a> <a href="https://linkedin.com/in/alexsorokoletov">LinkedIn</a> <a href="https://www.threads.com/@alex.sorokoletov">Threads</a> <span>Washington, D.C.</span></p>
+</footer>
+
+<div id="marks" aria-hidden="true"></div>
+</main>
+
+<aside class="rail" id="rail" aria-label="Page agent, scripted">
+  <div class="bar"><button class="grab" type="button" id="grab" aria-expanded="false" aria-controls="tray"><span id="grab-t">Rearrange this page</span></button><a class="mailto" href="mailto:alex@sorokoletov.com">Email Alex</a></div>
+  <div class="tray" id="tray">
+    <h2>What are you here for?</h2>
+    <p class="lab">An agent will rearrange the page for you. It is a script: no model runs, nothing is sent.</p>
+    <div class="routes" role="group" aria-label="Rearrange the page">
+      <button type="button" data-go="hire" aria-pressed="false">I am hiring</button>
+      <button type="button" data-go="decide" aria-pressed="false">How you decide</button>
+      <button type="button" data-go="code" aria-pressed="false">Just the code</button>
+      <button type="button" data-go="human" aria-pressed="false">The human</button>
+      <button type="button" data-go="home" aria-pressed="true">The page as written</button>
+    </div>
+    <pre id="trace" tabindex="0" aria-label="Agent trace"></pre>
+    <p class="count"><b id="count"></b><span id="count-l">tokens to read this page</span></p>
+    <a class="mailto" href="mailto:alex@sorokoletov.com">alex@sorokoletov.com</a>
+    <p class="ctl"><button type="button" id="skip" hidden>Skip to the result</button><button type="button" id="motion" aria-pressed="true">Motion on</button></p>
+  </div>
+</aside>
+</div>
+<p id="live" class="vh" role="status"></p>
+<div id="ptr" aria-hidden="true"><svg width="30" height="38" viewBox="0 0 30 38"><path d="M3 2.5v28l7.3-6.3 5.2 10.5 5.6-2.800L16 21.8h9.6z" fill="#35e05f" stroke="#0f1420" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
+
+    <script src="../scripts/agent.js"></script>
+  </body>
+</html>
