@@ -4,6 +4,8 @@
   "compatibility_date": "2026-12-01",
   // sorokoletov.com is the only public host; *.workers.dev would be a duplicate.
   "workers_dev": false,
+  // Without this, a production deploy turns branch previews off.
+  "preview_urls": true,
   "routes": [{ "pattern": "sorokoletov.com", "custom_domain": true }],
   "assets": {
     "directory": "dist",
